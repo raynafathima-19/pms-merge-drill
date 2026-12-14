@@ -1,0 +1,5 @@
+- README.md: Preserved loyalty discount and upstream tax-rounding policy.
+- package.json: Kept upstream version 2.0.0.
+- src/index.mjs: Preserved FEATURE="loyalty" and upstream POLICY="round-up".
+- src/pricing.mjs: Adopted baseRateCents and per-night upward tax rounding while retaining loyalty discounts.
+- Tests: Updated pricing for upstream contracts and deposit expectation for upward rounding.

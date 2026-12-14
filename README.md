@@ -12,9 +12,9 @@ npm test
 
 - Stays are half-open: `[check_in, check_out)`. A checkout day is free for the
   next guest.
-- Tax is calculated on the stay subtotal.
-- Totals are rounded to the nearest cent.
 - Loyalty discounts apply to the subtotal before tax.
+- Tax is calculated per night, rounded up to the next cent, then summed.
+- Totals are rounded up to the next cent.
 
 ## Layout
 

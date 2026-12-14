@@ -1,5 +1,5 @@
 export function roundCents(value) {
-  return Math.round(value)
+  return Math.ceil(value)
 }
 
 export function formatTotal(cents) {

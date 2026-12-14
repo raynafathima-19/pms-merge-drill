@@ -5,7 +5,11 @@ export function toDay(iso) {
 }
 
 export function overlaps(a, b) {
-  return a.from < b.to && b.from < a.to
+  return toDay(a.from) < toDay(b.to) && toDay(b.from) < toDay(a.to)
+}
+
+export function contains(outer, inner) {
+  return toDay(outer.from) <= toDay(inner.from) && toDay(inner.to) <= toDay(outer.to)
 }
 
 export function isSameDayTurnaround(a, b) {
